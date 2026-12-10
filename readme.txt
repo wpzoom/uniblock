@@ -3,7 +3,7 @@ Contributors: WPZOOM
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,6 +12,10 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 UniBlock is a next-generation WordPress theme that adopts the Full Site Editing concept. Using the new Theme Editor, you have complete control over the design of your website. You can now change not just the colors and fonts in your theme but also make changes to the layout and global sections like the header and footer. The theme is fully GDPR-compliant and doesn't use any external Google Fonts. All fonts are locally hosted. The theme bundles 6 Color Schemes and 19 Block Patterns. DEMO CONTENT & Documentation can be found here: https://www.wpzoom.com/documentation/uniblock/
 
 == Changelog ==
+
+= 2.0.3 =
+* New: "Edit your site with AI" card on the theme page, with one-click install of WPZOOM AI Connect
+* Improvements for WordPress 7.2
 
 = 2.0.2 =
 * Mobile menu: restored the theme's overlay colors (WordPress 7.1 started painting the open mobile menu white with white links); submenus now collapse into an accordion (tap the arrow to expand; the current page's branch opens automatically) and use the same font size as the top-level items

@@ -1,92 +1,759 @@
-#, fuzzy
+# Copyright (C) 2026 WPZOOM
+# This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: UniBlock\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-22 09:55+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: UniBlock 2.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/uniblock\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: \n"
-"Language: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.6.2; wp-6.0.2\n"
-"X-Domain: uniblock"
+"POT-Creation-Date: 2026-12-10T19:55:28+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: uniblock\n"
 
-#: inc/admin/theme-admin.php:126
-msgid "Are you are enjoying UniBlock? We would love to hear your feedback."
+#. Theme Name of the theme
+#: style.css
+#: functions.php:187
+#: inc/admin/theme-admin.php:45
+#: inc/admin/theme-admin.php:99
+#: inc/admin/theme-admin.php:112
+msgid "UniBlock"
 msgstr ""
 
-#: functions.php:144
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.wpzoom.com/themes/uniblock/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "UniBlock is a next-generation WordPress theme that adopts the Full Site Editing concept. Using the new Theme Editor, you have complete control over the design of your website. You can now change not just the colors and fonts in your theme but also make changes to the layout and global sections like the header and footer. The theme is fully GDPR-compliant and doesn't use any external Google Fonts. All fonts are locally hosted. The theme bundles 6 Color Schemes and 19 Block Patterns. DEMO CONTENT & Documentation can be found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://www.wpzoom.com/documentation/uniblock/"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+#: inc/admin/theme-admin.php:50
+msgid "WPZOOM"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.wpzoom.com/"
+msgstr ""
+
+#: functions.php:40
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:66
+#: functions.php:94
+msgid "Fill Background"
+msgstr ""
+
+#: functions.php:67
+#: functions.php:96
+msgid "Outline Background"
+msgstr ""
+
+#: functions.php:70
+#: functions.php:78
+#: functions.php:84
+#: functions.php:90
+msgid "Shadow"
+msgstr ""
+
+#: functions.php:71
+#: functions.php:79
+msgid "Border"
+msgstr ""
+
+#: functions.php:72
+msgid "Full-height"
+msgstr ""
+
+#: functions.php:75
+msgid "Rounded"
+msgstr ""
+
+#: functions.php:80
+msgid "Pull right"
+msgstr ""
+
+#: functions.php:81
+msgid "Pull left"
+msgstr ""
+
+#: functions.php:87
+msgid "No Disc"
+msgstr ""
+
+#: functions.php:93
+msgid "Fill"
+msgstr ""
+
+#: functions.php:95
+msgid "Outline"
+msgstr ""
+
+#: functions.php:126
+msgid "uniblock"
+msgstr ""
+
+#: functions.php:131
+msgid "Footer"
+msgstr ""
+
+#: functions.php:135
+msgid "Sections"
+msgstr ""
+
+#: functions.php:139
+msgid "Header"
+msgstr ""
+
+#: functions.php:143
+msgid "Pages"
+msgstr ""
+
+#: functions.php:147
 msgid "Blog Posts"
 msgstr ""
 
-#: functions.php:68 functions.php:76
-msgid "Border"
+#: functions.php:188
+msgid "A collection of fantasy fonts."
+msgstr ""
+
+#: functions.php:192
+msgid "Display"
+msgstr ""
+
+#: inc/admin/theme-admin.php:19
+msgid "UniBlock Getting Started"
+msgstr ""
+
+#: inc/admin/theme-admin.php:20
+msgid "UniBlock Theme"
 msgstr ""
 
 #: inc/admin/theme-admin.php:49
 msgid "Designed by "
 msgstr ""
 
-#: functions.php:90
-msgid "Fill"
+#: inc/admin/theme-admin.php:70
+msgid "Edit your site with AI"
 msgstr ""
 
-#: functions.php:63 functions.php:91
-msgid "Fill Background"
+#: inc/admin/theme-admin.php:71
+msgid "Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything."
 msgstr ""
 
-#: functions.php:128
-msgid "Footer"
+#: inc/admin/theme-admin.php:73
+msgid "Switch my site to a darker color palette."
 msgstr ""
 
-#: functions.php:69
-msgid "Full-height"
+#: inc/admin/theme-admin.php:74
+msgid "Fill the homepage patterns with copy for my bakery."
+msgstr ""
+
+#: inc/admin/theme-admin.php:75
+msgid "Add a team section to my About page."
+msgstr ""
+
+#: inc/admin/theme-admin.php:78
+msgid "Install AI Connect"
 msgstr ""
 
 #: inc/admin/theme-admin.php:79
-msgid ""
-"Get Access to More Patterns, Header & Footer Layouts with the PRO Version!"
+msgid "Activate AI Connect"
 msgstr ""
 
-#: inc/admin/theme-admin.php:98
-msgid "Get the PRO Version &rarr;"
+#: inc/admin/theme-admin.php:80
+msgid "Open AI Connect"
+msgstr ""
+
+#: inc/admin/theme-admin.php:81
+msgid "Installing AI Connect…"
+msgstr ""
+
+#: inc/admin/theme-admin.php:82
+msgid "Activating…"
+msgstr ""
+
+#: inc/admin/theme-admin.php:83
+msgid "Done. Opening AI Connect…"
 msgstr ""
 
 #: inc/admin/theme-admin.php:84
-msgid "Get UniBlock PRO &rarr;"
+msgid "That did not work:"
 msgstr ""
 
-#: inc/admin/theme-admin.php:96
-msgid "Get UniBlock PRO!"
+#: inc/admin/theme-admin.php:85
+msgid "Install it from WordPress instead"
 msgstr ""
 
-#: inc/admin/theme-admin.php:64
+#: inc/admin/theme-admin.php:86
+msgid "WPZOOM AI Connect needs WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/theme-admin.php:87
+msgid "You are not allowed to install plugins on this site."
+msgstr ""
+
+#: inc/admin/theme-admin.php:88
+msgid "You are not allowed to activate plugins on this site."
+msgstr ""
+
+#: inc/admin/theme-admin.php:89
+msgid "WordPress could not write the plugin files here."
+msgstr ""
+
+#: inc/admin/theme-admin.php:90
+msgid "Works with"
+msgstr ""
+
+#: inc/admin/theme-admin.php:91
+msgid "Learn more about AI Connect"
+msgstr ""
+
+#: inc/admin/theme-admin.php:92
+msgid "AI features need WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/theme-admin.php:101
 msgid "Getting Started"
 msgstr ""
 
-#: functions.php:136
-msgid "Header"
+#: inc/admin/theme-admin.php:103
+msgid "UniBlock is a next-generation WordPress theme that adopts the Full Site Editing concept. Using the new Theme Editor, you have complete control over the design of your website. You can now change not just the colors and fonts in your theme but also make changes to the layout and global sections like the header and footer."
 msgstr ""
 
-#. Author URI of the theme
-msgid "https://www.wpzoom.com/"
+#: inc/admin/theme-admin.php:106
+#: inc/admin/theme-admin.php:147
+msgid "UniBlock Documentation"
 msgstr ""
 
-#. URI of the theme
-msgid "https://www.wpzoom.com/themes/uniblock/"
+#: inc/admin/theme-admin.php:106
+#: inc/admin/theme-admin.php:144
+msgid "UniBlock PRO"
 msgstr ""
 
-#: inc/admin/theme-admin.php:125
+#: inc/admin/theme-admin.php:114
+msgid "UniBlock PRO Now Available!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:116
+msgid "Get Access to More Patterns, Header & Footer Layouts with the PRO Version!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:118
+msgid "UniBlock PRO comes packaged with numerous features to help you build beautiful websites in seconds. Get access to <strong>premium block patterns</strong>, <strong>header & footer layouts</strong>, and a <strong>1-click demo content importer</strong> to help you get started quickly."
+msgstr ""
+
+#: inc/admin/theme-admin.php:121
+msgid "Get UniBlock PRO &rarr;"
+msgstr ""
+
+#: inc/admin/theme-admin.php:133
+msgid "Get UniBlock PRO!"
+msgstr ""
+
+#: inc/admin/theme-admin.php:134
+msgid "We've released UniBlock PRO, an advanced version of the UniBlock theme. The PRO version includes additional patterns, header & footer layouts, and more."
+msgstr ""
+
+#: inc/admin/theme-admin.php:135
+msgid "Get the PRO Version &rarr;"
+msgstr ""
+
+#: inc/admin/theme-admin.php:140
+msgid "Useful Links"
+msgstr ""
+
+#: inc/admin/theme-admin.php:144
+msgid "NEW"
+msgstr ""
+
+#: inc/admin/theme-admin.php:150
+msgid "Support"
+msgstr ""
+
+#: inc/admin/theme-admin.php:153
+msgid "View our Premium Themes"
+msgstr ""
+
+#: inc/admin/theme-admin.php:156
+msgid "View our Premium Plugins"
+msgstr ""
+
+#: inc/admin/theme-admin.php:162
 msgid "Leave us a review"
 msgstr ""
 
-#: functions.php:84
-msgid "No Disc"
+#: inc/admin/theme-admin.php:163
+msgid "Are you are enjoying UniBlock? We would love to hear your feedback."
+msgstr ""
+
+#: inc/admin/theme-admin.php:164
+msgid "Submit a review"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer-default.php:18
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content."
+msgstr ""
+
+#: patterns/footer-default.php:34
+msgid "Company"
+msgstr ""
+
+#: patterns/footer-default.php:42
+msgid "Legal"
+msgstr ""
+
+#: patterns/footer-default.php:50
+msgid "Subscribe to our Newsletter"
+msgstr ""
+
+#: patterns/footer-default.php:54
+#: patterns/page-blog.php:90
+#: patterns/sidebar.php:15
+msgid "Sign up with your email address to receive our weekly news"
+msgstr ""
+
+#: patterns/footer-default.php:59
+#: patterns/page-blog.php:96
+#: patterns/sidebar.php:21
+msgid "Email address"
+msgstr ""
+
+#: patterns/footer-default.php:60
+#: patterns/page-blog.php:86
+#: patterns/page-blog.php:97
+#: patterns/sidebar.php:11
+#: patterns/sidebar.php:22
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/footer-default.php:72
+msgid "Copyright ©"
+msgstr ""
+
+#. translators: %1$s: opening link tag, %2$s: closing link tag.
+#: patterns/footer-default.php:76
+#, php-format
+msgid "Powered by WordPress. Designed by %1$sWPZOOM%2$s"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php
+msgctxt "Pattern title"
+msgid "Featured boxes with text, button"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:16
+#: patterns/page-services.php:134
+msgid "OTHER SERVICES"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/general-boxes-three-main-background.php:20
+#: patterns/general-boxes-three.php:20
+#: patterns/page-about.php:172
+#: patterns/page-front-page.php:94
+#: patterns/page-services.php:138
+#, php-format
+msgid "Bring the world to %1$syour solutions"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:36
+#: patterns/general-boxes-three.php:36
+#: patterns/page-about.php:186
+#: patterns/page-front-page.php:108
+#: patterns/page-services.php:58
+#: patterns/page-services.php:152
+msgid "Service 1"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:40
+#: patterns/general-boxes-three-main-background.php:60
+#: patterns/general-boxes-three-main-background.php:80
+#: patterns/general-boxes-three.php:40
+#: patterns/general-boxes-three.php:60
+#: patterns/general-boxes-three.php:80
+#: patterns/page-about.php:190
+#: patterns/page-about.php:208
+#: patterns/page-about.php:226
+#: patterns/page-front-page.php:112
+#: patterns/page-front-page.php:130
+#: patterns/page-front-page.php:148
+#: patterns/page-front-page.php:241
+#: patterns/page-front-page.php:273
+#: patterns/page-front-page.php:305
+#: patterns/page-services.php:156
+#: patterns/page-services.php:174
+#: patterns/page-services.php:192
+msgid "Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus. Cras justo odio, dapibus ac facilisis in, egestas eget quam."
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:44
+#: patterns/general-boxes-three-main-background.php:64
+#: patterns/general-boxes-three-main-background.php:84
+#: patterns/general-boxes-three.php:44
+#: patterns/general-boxes-three.php:64
+#: patterns/general-boxes-three.php:84
+#: patterns/page-about.php:194
+#: patterns/page-about.php:212
+#: patterns/page-about.php:230
+#: patterns/page-front-page.php:69
+#: patterns/page-front-page.php:116
+#: patterns/page-front-page.php:134
+#: patterns/page-front-page.php:152
+#: patterns/page-services.php:80
+#: patterns/page-services.php:114
+#: patterns/page-services.php:160
+#: patterns/page-services.php:178
+#: patterns/page-services.php:196
+msgid "Learn more"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:56
+#: patterns/general-boxes-three.php:56
+#: patterns/page-about.php:204
+#: patterns/page-front-page.php:126
+#: patterns/page-services.php:92
+#: patterns/page-services.php:170
+msgid "Service 2"
+msgstr ""
+
+#: patterns/general-boxes-three-main-background.php:76
+#: patterns/general-boxes-three.php:76
+#: patterns/page-about.php:222
+#: patterns/page-front-page.php:144
+#: patterns/page-services.php:188
+msgid "Service 3"
+msgstr ""
+
+#: patterns/general-boxes-three.php
+msgctxt "Pattern title"
+msgid "Featured boxes with text, button."
+msgstr ""
+
+#: patterns/general-boxes-three.php:16
+#: patterns/page-about.php:168
+#: patterns/page-front-page.php:90
+msgid "WHAT WE DO"
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php
+msgctxt "Pattern title"
+msgid "Call-to-action with text, button."
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:12
+#: patterns/page-about.php:454
+#: patterns/page-contact.php:183
+msgid "Thinking about joining our team?"
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:16
+#: patterns/page-about.php:458
+#: patterns/page-contact.php:187
+msgid "Check out our open positions, or drop us a line, say hi."
+msgstr ""
+
+#: patterns/general-cta-button-main-background.php:23
+#: patterns/page-about.php:465
+#: patterns/page-contact.php:194
+msgid "View Job Openings"
+msgstr ""
+
+#: patterns/general-cta-button.php
+msgctxt "Pattern title"
+msgid "Call-to-action with text, button"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/general-cta-button.php:18
+#, php-format
+msgid "Excepteur sint occaecat %1$scupidatat non proident"
+msgstr ""
+
+#: patterns/general-cta-button.php:25
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php
+msgctxt "Pattern title"
+msgid "Pricing table with list, buttons."
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:15
+msgid "Pricing Table"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:30
+msgid "Starter"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:44
+#: patterns/general-pricing-three-columns.php:108
+#: patterns/general-pricing-three-columns.php:172
+msgid "Feature #1"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:52
+#: patterns/general-pricing-three-columns.php:116
+#: patterns/general-pricing-three-columns.php:180
+msgid "Feature #2"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:60
+#: patterns/general-pricing-three-columns.php:124
+#: patterns/general-pricing-three-columns.php:188
+msgid "Feature #3"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:68
+#: patterns/general-pricing-three-columns.php:132
+#: patterns/general-pricing-three-columns.php:196
+msgid "Feature #4"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:76
+#: patterns/general-pricing-three-columns.php:140
+#: patterns/general-pricing-three-columns.php:204
+msgid "Feature #5"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:81
+#: patterns/general-pricing-three-columns.php:145
+#: patterns/general-pricing-three-columns.php:209
+msgid "Sign Up Now"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:94
+msgid "Professional"
+msgstr ""
+
+#: patterns/general-pricing-three-columns.php:158
+msgid "Agency"
+msgstr ""
+
+#: patterns/general-team-two-columns.php
+msgctxt "Pattern title"
+msgid "Team with image, text, social icons."
+msgstr ""
+
+#: patterns/general-team-two-columns.php:17
+#: patterns/page-about.php:244
+#: patterns/page-front-page.php:472
+msgid "OUR TEAM"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/general-team-two-columns.php:21
+#: patterns/page-front-page.php:476
+#, php-format
+msgid "Meet the%1$sTeam"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:39
+#: patterns/page-about.php:266
+#: patterns/page-front-page.php:494
+msgid "Jimmy Banh"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:43
+#: patterns/page-about.php:270
+#: patterns/page-front-page.php:498
+msgid "Co-founder / CEO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:47
+#: patterns/general-team-two-columns.php:69
+#: patterns/general-team-two-columns.php:91
+#: patterns/general-team-two-columns.php:119
+#: patterns/general-team-two-columns.php:141
+#: patterns/general-team-two-columns.php:163
+#: patterns/page-about.php:274
+#: patterns/page-about.php:296
+#: patterns/page-about.php:318
+#: patterns/page-about.php:346
+#: patterns/page-about.php:368
+#: patterns/page-about.php:390
+#: patterns/page-front-page.php:502
+#: patterns/page-front-page.php:524
+#: patterns/page-front-page.php:546
+#: patterns/page-front-page.php:574
+#: patterns/page-front-page.php:596
+#: patterns/page-front-page.php:618
+#: patterns/page-services.php:21
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type."
+msgstr ""
+
+#: patterns/general-team-two-columns.php:61
+#: patterns/page-about.php:288
+#: patterns/page-front-page.php:516
+msgid "Cynthia Howery"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:65
+#: patterns/page-about.php:292
+#: patterns/page-front-page.php:520
+msgid "CCO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:83
+#: patterns/page-about.php:310
+#: patterns/page-front-page.php:538
+msgid "Leo Palmieri"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:87
+#: patterns/page-about.php:314
+#: patterns/page-front-page.php:542
+msgid "CFO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:111
+#: patterns/page-about.php:338
+#: patterns/page-front-page.php:566
+msgid "Randy Phillips"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:115
+#: patterns/page-about.php:342
+#: patterns/page-front-page.php:570
+msgid "COO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:133
+#: patterns/page-about.php:360
+#: patterns/page-front-page.php:588
+msgid "Jennie Thompson"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:137
+#: patterns/page-about.php:364
+#: patterns/page-front-page.php:592
+msgid "CLCO"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:155
+#: patterns/page-about.php:382
+#: patterns/page-front-page.php:610
+msgid "Sharon Austin"
+msgstr ""
+
+#: patterns/general-team-two-columns.php:159
+#: patterns/page-about.php:386
+#: patterns/page-front-page.php:614
+msgid "CTO"
+msgstr ""
+
+#: patterns/general-testimonials.php
+msgctxt "Pattern title"
+msgid "Testimonials with text."
+msgstr ""
+
+#: patterns/general-testimonials.php:15
+#: patterns/page-front-page.php:379
+#: patterns/page-services.php:256
+msgid "TESTIMONIALS"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/general-testimonials.php:19
+#: patterns/page-front-page.php:383
+#: patterns/page-services.php:260
+#, php-format
+msgid "What people say%1$sabout us"
+msgstr ""
+
+#: patterns/general-testimonials.php:29
+#: patterns/general-testimonials.php:45
+#: patterns/page-front-page.php:393
+#: patterns/page-front-page.php:409
+#: patterns/page-services.php:270
+#: patterns/page-services.php:286
+msgid "\"Etiam porta sem malesuada magna mollis euismod. Donec id elit non mi porta gravida at eget metus. Cras justo odio, dapibus ac facilisis in, egestas eget quam.\""
+msgstr ""
+
+#: patterns/general-testimonials.php:38
+#: patterns/page-front-page.php:402
+#: patterns/page-services.php:279
+msgid "Eva Lester"
+msgstr ""
+
+#: patterns/general-testimonials.php:38
+#: patterns/page-front-page.php:402
+#: patterns/page-services.php:279
+msgid "Senior Supervisors ・ Fables"
+msgstr ""
+
+#: patterns/general-testimonials.php:54
+#: patterns/page-front-page.php:418
+#: patterns/page-services.php:295
+msgid "James Richardson"
+msgstr ""
+
+#: patterns/general-testimonials.php:54
+#: patterns/page-front-page.php:418
+#: patterns/page-services.php:295
+msgid "Environmental Economist"
+msgstr ""
+
+#: patterns/general-testimonials.php:65
+#: patterns/page-front-page.php:429
+msgid "View more"
+msgstr ""
+
+#: patterns/header-blog.php
+msgctxt "Pattern title"
+msgid "Header Blog"
+msgstr ""
+
+#: patterns/header-blog.php:18
+#: patterns/page-blog.php:17
+msgid "Our News"
+msgstr ""
+
+#: patterns/header-blog.php:22
+#: patterns/page-blog.php:21
+msgid "Latest announcement, articles, and more!"
+msgstr ""
+
+#: patterns/header-default-main-background.php
+msgctxt "Pattern title"
+msgid "Header cover"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/header-default-main-background.php:18
+#: patterns/page-about.php:17
+#: patterns/page-services.php:17
+#, php-format
+msgid "We help companies build %1$sgreat solutions"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header with site title, navigation."
+msgstr ""
+
+#: patterns/header-default.php:19
+msgid "Contact us"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "404 error content."
 msgstr ""
 
 #: patterns/hidden-404.php:9
@@ -94,229 +761,672 @@ msgid "Not found, error 404"
 msgstr ""
 
 #: patterns/hidden-404.php:12
-msgid ""
-"Oops, the page you are looking for does not exist or is no longer available. "
-"Everything is still awesome. Just use the search form to find your way."
+msgid "Oops, the page you are looking for does not exist or is no longer available. Everything is still awesome. Just use the search form to find your way."
 msgstr ""
 
-#: functions.php:92
-msgid "Outline"
-msgstr ""
-
-#: functions.php:64 functions.php:93
-msgid "Outline Background"
-msgstr ""
-
-#: functions.php:140
-msgid "Pages"
-msgstr ""
-
-#: patterns/hidden-404.php:2
-msgctxt "Pattern title"
-msgid "404 error content."
-msgstr ""
-
-#: patterns/page-about.php:2
+#: patterns/page-about.php
 msgctxt "Pattern title"
 msgid "About page"
 msgstr ""
 
-#: patterns/page-blog.php:2
+#: patterns/page-about.php:36
+msgid "OUR STORY"
+msgstr ""
+
+#: patterns/page-about.php:40
+#: patterns/page-front-page.php:60
+#: patterns/page-services.php:42
+msgid "We are your partner in growth"
+msgstr ""
+
+#. translators: %1$s: opening link tag, %2$s: closing link tag, %3$s: line breaks.
+#: patterns/page-about.php:44
+#: patterns/page-about.php:154
+#: patterns/page-front-page.php:64
+#, php-format
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who %1$sneed some type%2$s to visualize what the actual copy might look like if it were real content.%3$sIf you want to read, I might suggest a good book, perhaps Hemingway or Melville. That’s why they call it, the dummy copy. This, of course, is not the real copy for this entry. Rest assured, the words will expand the concept. With clarity. Conviction. And a little wit."
+msgstr ""
+
+#: patterns/page-about.php:65
+#: patterns/page-front-page.php:346
+msgid "Happy Customers"
+msgstr ""
+
+#: patterns/page-about.php:83
+msgid "Partners around the World"
+msgstr ""
+
+#: patterns/page-about.php:103
+msgid "Offices in different countries"
+msgstr ""
+
+#: patterns/page-about.php:121
+msgid "Team Members"
+msgstr ""
+
+#: patterns/page-about.php:146
+msgid "OUR EXPERTISE"
+msgstr ""
+
+#: patterns/page-about.php:150
+msgid "Duis aute irure dolor reprehenderit"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/page-about.php:248
+#, php-format
+msgid "We are friendly %1$sand collaborative"
+msgstr ""
+
+#: patterns/page-about.php:414
+#: patterns/page-contact.php:143
+msgid "WHERE ARE WE LOCATED"
+msgstr ""
+
+#: patterns/page-about.php:418
+msgid "Our Location"
+msgstr ""
+
+#: patterns/page-blog.php
 msgctxt "Pattern title"
 msgid "Blog page with sidebar"
 msgstr ""
 
-#: patterns/general-cta-button.php:2
-msgctxt "Pattern title"
-msgid "Call-to-action with text, button"
+#: patterns/page-blog.php:95
+#: patterns/sidebar.php:20
+msgid "Name"
 msgstr ""
 
-#: patterns/general-cta-button-main-background.php:2
-msgctxt "Pattern title"
-msgid "Call-to-action with text, button."
+#: patterns/page-blog.php:112
+#: patterns/sidebar.php:37
+msgid "Latest news"
 msgstr ""
 
-#: patterns/page-contact.php:2
+#: patterns/page-blog.php:128
+#: patterns/sidebar.php:53
+msgid "Categories"
+msgstr ""
+
+#: patterns/page-blog.php:144
+#: patterns/page-blog.php:147
+#: patterns/sidebar.php:69
+#: patterns/sidebar.php:72
+msgid "Search"
+msgstr ""
+
+#: patterns/page-blog.php:147
+#: patterns/sidebar.php:72
+msgid "Enter your keywords"
+msgstr ""
+
+#: patterns/page-contact.php
 msgctxt "Pattern title"
 msgid "Contact"
 msgstr ""
 
-#: patterns/general-boxes-three-main-background.php:2
-msgctxt "Pattern title"
-msgid "Featured boxes with text, button"
+#: patterns/page-contact.php:18
+msgid "Talk to us"
 msgstr ""
 
-#: patterns/general-boxes-three.php:2
-msgctxt "Pattern title"
-msgid "Featured boxes with text, button."
+#: patterns/page-contact.php:22
+msgid "Aenean lacinia bibendum nulla sed consectetur. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Maecenas sed diam eget risus varius blandit sit amet non magna. Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit."
 msgstr ""
 
-#: patterns/footer-default.php:2
-msgctxt "Pattern title"
-msgid "Footer"
+#: patterns/page-contact.php:48
+msgid "Let's Connect!"
 msgstr ""
 
-#: patterns/header-blog.php:2
-msgctxt "Pattern title"
-msgid "Header Blog"
+#: patterns/page-contact.php:52
+msgid "We’re happy to discuss your needs!"
 msgstr ""
 
-#: patterns/header-default-main-background.php:2
-msgctxt "Pattern title"
-msgid "Header cover"
+#. translators: %1$s: opening link tag, %2$s: closing link tag.
+#: patterns/page-contact.php:56
+#: patterns/page-services.php:62
+#: patterns/page-services.php:96
+#, php-format
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who %1$sneed some type%2$s to visualize what the actual copy might look like if it were real content."
 msgstr ""
 
-#: patterns/header-default.php:2
-msgctxt "Pattern title"
-msgid "Header with site title, navigation."
+#: patterns/page-contact.php:64
+msgid "Your Name"
 msgstr ""
 
-#: patterns/page-front-page.php:2
+#: patterns/page-contact.php:67
+msgid "Your Email"
+msgstr ""
+
+#: patterns/page-contact.php:70
+#: patterns/page-contact.php:124
+msgid "Phone"
+msgstr ""
+
+#: patterns/page-contact.php:73
+msgid "Your Message"
+msgstr ""
+
+#: patterns/page-contact.php:77
+msgid "Submit"
+msgstr ""
+
+#: patterns/page-contact.php:100
+msgid "UNIBLOCK"
+msgstr ""
+
+#: patterns/page-contact.php:108
+msgid "Address"
+msgstr ""
+
+#: patterns/page-contact.php:116
+msgid "Email"
+msgstr ""
+
+#: patterns/page-contact.php:147
+msgid "Our Locations"
+msgstr ""
+
+#: patterns/page-front-page.php
 msgctxt "Pattern title"
 msgid "Homepage"
 msgstr ""
 
-#: patterns/query-default.php:2
-msgctxt "Pattern title"
-msgid "List of posts in one column."
+#: patterns/page-front-page.php:18
+msgid "Unblock your creative potential with UniBlock."
 msgstr ""
 
-#: patterns/general-pricing-three-columns.php:2
-msgctxt "Pattern title"
-msgid "Pricing table with list, buttons."
+#: patterns/page-front-page.php:24
+msgid "Donec id elit non mi porta gravida at eget metus. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 msgstr ""
 
-#: patterns/page-services.php:2
+#: patterns/page-front-page.php:28
+msgid "Explore more"
+msgstr ""
+
+#: patterns/page-front-page.php:56
+msgid "WHO WE ARE"
+msgstr ""
+
+#: patterns/page-front-page.php:166
+#: patterns/page-front-page.php:645
+msgid "Monetise and scale with UniBlock"
+msgstr ""
+
+#: patterns/page-front-page.php:174
+#: patterns/page-front-page.php:658
+#: patterns/page-front-page.php:672
+#: patterns/page-front-page.php:686
+msgid "This is some dummy copy. You’re not really supposed to read this dummy copy, it is just a place holder for people who need some type to visualize what the actual copy might look like if it were real content"
+msgstr ""
+
+#: patterns/page-front-page.php:179
+#: patterns/page-front-page.php:246
+#: patterns/page-front-page.php:278
+#: patterns/page-front-page.php:310
+#: patterns/page-services.php:67
+#: patterns/page-services.php:101
+msgid "Ut enim ad minim veniam"
+msgstr ""
+
+#: patterns/page-front-page.php:183
+#: patterns/page-front-page.php:250
+#: patterns/page-front-page.php:282
+#: patterns/page-front-page.php:314
+#: patterns/page-services.php:71
+#: patterns/page-services.php:105
+msgid "Excepteur sint occaecat"
+msgstr ""
+
+#: patterns/page-front-page.php:187
+#: patterns/page-front-page.php:254
+#: patterns/page-front-page.php:286
+#: patterns/page-front-page.php:318
+#: patterns/page-services.php:75
+#: patterns/page-services.php:109
+msgid "Duis aute irure dolor in reprehenderit"
+msgstr ""
+
+#: patterns/page-front-page.php:199
+msgid "HOW WE DO"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/page-front-page.php:205
+#: patterns/page-services.php:224
+#, php-format
+msgid "We trust our work %1$sprocess"
+msgstr ""
+
+#: patterns/page-front-page.php:212
+#: patterns/page-services.php:231
+msgid "Get a free quote"
+msgstr ""
+
+#: patterns/page-front-page.php:237
+#: patterns/page-front-page.php:269
+#: patterns/page-front-page.php:301
+msgid "Process 1"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/page-front-page.php:332
+#, php-format
+msgid "We are proud of your %1$saccomplishments"
+msgstr ""
+
+#: patterns/page-front-page.php:356
+msgid "Projects Completed"
+msgstr ""
+
+#: patterns/page-front-page.php:366
+msgid "Different Branches"
+msgstr ""
+
+#: patterns/page-front-page.php:444
+msgid "TRUSTED BY"
+msgstr ""
+
+#. translators: %1$s: line break.
+#: patterns/page-front-page.php:448
+#, php-format
+msgid "They're already winning %1$swith us"
+msgstr ""
+
+#: patterns/page-front-page.php:704
+msgid "LATEST NEWS"
+msgstr ""
+
+#: patterns/page-front-page.php:708
+msgid "Our Blog"
+msgstr ""
+
+#: patterns/page-services.php
 msgctxt "Pattern title"
 msgid "Services"
 msgstr ""
 
-#: patterns/sidebar.php:2
+#: patterns/page-services.php:38
+msgid "OUR SERVICES"
+msgstr ""
+
+#: patterns/page-services.php:218
+msgid "HOW WE WORK"
+msgstr ""
+
+#: patterns/query-default.php
+msgctxt "Pattern title"
+msgid "List of posts in one column."
+msgstr ""
+
+#: patterns/sidebar.php
 msgctxt "Pattern title"
 msgid "Sidebar"
 msgstr ""
 
-#: patterns/general-team-two-columns.php:2
-msgctxt "Pattern title"
-msgid "Team with image, text, social icons."
+#: theme.json
+msgctxt "Custom template name"
+msgid "About"
 msgstr ""
 
-#: patterns/general-testimonials.php:2
-msgctxt "Pattern title"
-msgid "Testimonials with text."
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog"
 msgstr ""
 
-#: functions.php:40
-msgid "Primary Menu"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Services"
 msgstr ""
 
-#: functions.php:78
-msgid "Pull left"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Contact"
 msgstr ""
 
-#: functions.php:77
-msgid "Pull right"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Homepage"
 msgstr ""
 
-#: functions.php:72
-msgid "Rounded"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with Sidebar"
 msgstr ""
 
-#: functions.php:132
-msgid "Sections"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full-width Post"
 msgstr ""
 
-#: functions.php:67 functions.php:75 functions.php:81 functions.php:87
-msgid "Shadow"
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
 msgstr ""
 
-#: inc/admin/theme-admin.php:127
-msgid "Submit a review"
+#: theme.json
+msgctxt "Custom template name"
+msgid "No Title"
 msgstr ""
 
-#: inc/admin/theme-admin.php:113
-msgid "Support"
+#: theme.json
+#: styles/epilogue.json
+#: styles/poppins.json
+msgctxt "Gradient name"
+msgid "Secondary to Light"
 msgstr ""
 
-#. Name of the theme
-#: inc/admin/theme-admin.php:45 inc/admin/theme-admin.php:62
-#: inc/admin/theme-admin.php:75
-msgid "UniBlock"
+#: theme.json
+#: styles/epilogue.json
+#: styles/poppins.json
+msgctxt "Gradient name"
+msgid "Black to Tertiary"
 msgstr ""
 
-#: functions.php:123
-msgid "uniblock"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Primary"
 msgstr ""
 
-#: inc/admin/theme-admin.php:69 inc/admin/theme-admin.php:110
-msgid "UniBlock Documentation"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Secondary"
 msgstr ""
 
-#: inc/admin/theme-admin.php:19
-msgid "UniBlock Getting Started"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Header & Footer"
 msgstr ""
 
-#: inc/admin/theme-admin.php:66
-msgid ""
-"UniBlock is a next-generation WordPress theme that adopts the Full Site "
-"Editing concept. Using the new Theme Editor, you have complete control over "
-"the design of your website. You can now change not just the colors and fonts "
-"in your theme but also make changes to the layout and global sections like "
-"the header and footer."
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Tertiary"
 msgstr ""
 
-#. Description of the theme
-msgid ""
-"UniBlock is a next-generation WordPress theme that adopts the Full Site "
-"Editing concept. Using the new Theme Editor, you have complete control over "
-"the design of your website. You can now change not just the colors and fonts "
-"in your theme but also make changes to the layout and global sections like "
-"the header and footer. The theme is fully GDPR-compliant and doesn't use any "
-"external Google Fonts. All fonts are locally hosted. The theme bundles 6 "
-"Color Schemes and 19 Block Patterns. DEMO CONTENT &amp; Documentation can be "
-"found here: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#10132; &nbsp;&nbsp;&nbsp;&nbsp;"
-"&nbsp; https://www.wpzoom.com/documentation/uniblock/"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "LightGrey"
 msgstr ""
 
-#: inc/admin/theme-admin.php:69 inc/admin/theme-admin.php:107
-msgid "UniBlock PRO"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Foreground"
 msgstr ""
 
-#: inc/admin/theme-admin.php:81
-msgid ""
-"UniBlock PRO comes packaged with numerous features to help you build "
-"beautiful websites in seconds. Get access to <strong>premium block "
-"patterns</strong>, <strong>header & footer layouts</strong>, and a <strong>1-"
-"click demo content importer</strong> to help you get started quickly."
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Background"
 msgstr ""
 
-#: inc/admin/theme-admin.php:77
-msgid "UniBlock PRO Now Available!"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "White"
 msgstr ""
 
-#: inc/admin/theme-admin.php:20
-msgid "UniBlock Theme"
+#: theme.json
+#: styles/bitter.json
+#: styles/epilogue.json
+#: styles/montserrat.json
+#: styles/poppins.json
+#: styles/yeseva-one.json
+msgctxt "Color name"
+msgid "Light Background"
 msgstr ""
 
-#: inc/admin/theme-admin.php:103
-msgid "Useful Links"
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Square"
 msgstr ""
 
-#: inc/admin/theme-admin.php:119
-msgid "View our Premium Plugins"
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Landscape 4:3"
 msgstr ""
 
-#: inc/admin/theme-admin.php:116
-msgid "View our Premium Themes"
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Wide 16:9"
 msgstr ""
 
-#: inc/admin/theme-admin.php:97
-msgid ""
-"We've released UniBlock PRO, an advanced version of the UniBlock theme. The "
-"PRO version includes additional patterns, header & footer layouts, and more."
+#: theme.json
+msgctxt "Aspect ratio name"
+msgid "Portrait 3:4"
 msgstr ""
 
-#. Author of the theme
-#: inc/admin/theme-admin.php:50
-msgid "WPZOOM"
+#: theme.json
+msgctxt "Shadow name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "xSmall"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "xLarge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Font"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Epilogue"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Nunito"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Yeseva One"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Josefin Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bitter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "xLarge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "36px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "48px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "60px"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "72px"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header Hero"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Call-to-action"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Comments"
+msgstr ""
+
+#: styles/accent-section.json
+msgctxt "Style variation name"
+msgid "Accent"
+msgstr ""
+
+#: styles/bitter.json
+msgctxt "Style variation name"
+msgid "Bitter"
+msgstr ""
+
+#: styles/dark-section.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr ""
+
+#: styles/epilogue.json
+msgctxt "Style variation name"
+msgid "Epilogue"
+msgstr ""
+
+#: styles/montserrat.json
+msgctxt "Style variation name"
+msgid "Montserrat"
+msgstr ""
+
+#: styles/poppins.json
+msgctxt "Style variation name"
+msgid "Poppins"
+msgstr ""
+
+#: styles/yeseva-one.json
+msgctxt "Style variation name"
+msgid "Yeseva One"
 msgstr ""
