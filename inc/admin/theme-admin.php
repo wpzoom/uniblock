@@ -59,6 +59,43 @@ function uniblock_admin_page_content() {
 				<div class="uniblock-grid-content">
 					<div class="uniblock-body">
 
+						<?php
+						// WPZOOM AI Connect: the shared AI card (mark, prompts as chat messages, one-click install or "Open AI Connect").
+						// Only where it can run (WordPress 6.9+, the Abilities API).
+						if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) {
+							echo '<style>.uniblock-body > .wpzoom-aic-card{max-width:none;margin:0 0 32px}</style>';
+							WPZOOM_AI_Connect_Installer::card(
+								array(
+									'source'  => 'uniblock-theme-dashboard',
+									'title'   => __( 'Edit your site with AI', 'uniblock' ),
+									'text'    => __( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything.', 'uniblock' ),
+									'prompts' => array(
+										__( 'Switch my site to a darker color palette.', 'uniblock' ),
+										__( 'Fill the homepage patterns with copy for my bakery.', 'uniblock' ),
+										__( 'Add a team section to my About page.', 'uniblock' ),
+									),
+									'labels'  => array(
+										'install'           => __( 'Install AI Connect', 'uniblock' ),
+										'activate'          => __( 'Activate AI Connect', 'uniblock' ),
+										'open'              => __( 'Open AI Connect', 'uniblock' ),
+										'installing'        => __( 'Installing AI Connect…', 'uniblock' ),
+										'activating'        => __( 'Activating…', 'uniblock' ),
+										'done'              => __( 'Done. Opening AI Connect…', 'uniblock' ),
+										'failed'            => __( 'That did not work:', 'uniblock' ),
+										'fallback'          => __( 'Install it from WordPress instead', 'uniblock' ),
+										'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'uniblock' ),
+										'error_install'     => __( 'You are not allowed to install plugins on this site.', 'uniblock' ),
+										'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'uniblock' ),
+										'error_files'       => __( 'WordPress could not write the plugin files here.', 'uniblock' ),
+										'works_with'        => __( 'Works with', 'uniblock' ),
+										'learn_more'        => __( 'Learn more about AI Connect', 'uniblock' ),
+										'unsupported'       => __( 'AI features need WordPress 6.9 or newer.', 'uniblock' ),
+									),
+								)
+							);
+						}
+						?>
+
                         <a href="https://www.wpzoom.com/" target="_blank"><img class="center" src="<?php echo esc_url( get_template_directory_uri() . '/assets/admin/img/uniblock.png' ); ?>" alt="<?php echo esc_attr__( 'UniBlock', 'uniblock' ); ?>" /></a>
 
 						<h1 class="uniblock-title"><?php esc_html_e( 'Getting Started', 'uniblock' ); ?></h1>
@@ -97,42 +134,6 @@ function uniblock_admin_page_content() {
                             <p><?php echo esc_html__( 'We\'ve released UniBlock PRO, an advanced version of the UniBlock theme. The PRO version includes additional patterns, header & footer layouts, and more.', 'uniblock' ); ?></p>
                             <a href="https://www.wpzoom.com/themes/uniblock-pro/?utm_source=wp-admin&utm_medium=uniblock-free&utm_campaign=uniblock-about-free" class="button button-primary button-hero" style="text-decoration: none;" target="_blank"><?php esc_html_e( 'Get the PRO Version &rarr;', 'uniblock' ); ?></a>
                         </div>
-
-						<?php
-						// WPZOOM AI Connect: install and activate it in one click, or open it. Only where it can run
-						// (WordPress 6.9+, the Abilities API).
-						if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) :
-							?>
-						<div class="uniblock-widget">
-							<h2 class="uniblock-widget-title"><?php esc_html_e( 'Edit with AI', 'uniblock' ); ?></h2>
-							<p><?php esc_html_e( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask: change colors and layouts, add pages and sections, or fill the patterns with your own content.', 'uniblock' ); ?></p>
-							<p>
-								<?php
-								WPZOOM_AI_Connect_Installer::button(
-									array(
-										'source' => 'uniblock-theme-dashboard',
-										'class'  => 'button button-primary',
-										'labels' => array(
-											'install'           => __( 'Install AI Connect', 'uniblock' ),
-											'activate'          => __( 'Activate AI Connect', 'uniblock' ),
-											'open'              => __( 'Open AI Connect', 'uniblock' ),
-											'installing'        => __( 'Installing AI Connect…', 'uniblock' ),
-											'activating'        => __( 'Activating…', 'uniblock' ),
-											'done'              => __( 'Done. Opening AI Connect…', 'uniblock' ),
-											'failed'            => __( 'That did not work:', 'uniblock' ),
-											'fallback'          => __( 'Install it from WordPress instead', 'uniblock' ),
-											'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'uniblock' ),
-											'error_install'     => __( 'You are not allowed to install plugins on this site.', 'uniblock' ),
-											'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'uniblock' ),
-											'error_files'       => __( 'WordPress could not write the plugin files here.', 'uniblock' ),
-										),
-									)
-								);
-								?>
-								<a href="<?php echo esc_url( 'https://www.wpzoom.com/plugins/ai-connect/' ); ?>" class="button" style="text-decoration: none;" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'uniblock' ); ?></a>
-							</p>
-						</div>
-						<?php endif; ?>
 
 
 						<div class="uniblock-widget">
